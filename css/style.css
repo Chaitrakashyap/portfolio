@@ -276,6 +276,8 @@ em.accent, .hero h1 em, .statement em, .contact-block h2 em { font-family: var(-
 .shot:hover img { transform: scale(1.03); }
 .gallery.contain .shot { padding: 10px; border: 1px solid var(--line); background: var(--bg); }
 .gallery.contain .shot img { object-fit: contain; border-radius: 8px; }
+.gallery.certs .shot { aspect-ratio: 3 / 4; }
+.gallery figcaption a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
 .gallery figcaption { font-size: 15px; color: var(--muted); line-height: 1.45; }
 
 /* Empty states */
