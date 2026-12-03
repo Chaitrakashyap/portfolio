@@ -638,20 +638,27 @@ em.accent, .hero h1 em, .statement em, .big-statement em { font-weight: 500; }
   .tool-grid.sites .chips { display: flex; }
 }
 
-/* ---------- Header: My websites menu ---------- */
-.nav .nav-ext { display: none; }
-.sites-menu { position: relative; }
-.sites-menu summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px; border: 1px solid var(--green); border-radius: 999px; color: var(--green); font-size: 15px; font-weight: 600; white-space: nowrap; transition: background 0.2s; }
-.sites-menu summary::-webkit-details-marker { display: none; }
-.sites-menu summary::after { content: ""; width: 6px; height: 6px; border-right: 1.8px solid currentColor; border-bottom: 1.8px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.2s; }
-.sites-menu[open] summary::after { transform: translateY(1px) rotate(-135deg); }
-.sites-menu summary:hover, .sites-menu[open] summary { background: color-mix(in srgb, var(--green) 10%, transparent); }
-.sites-pop { position: absolute; right: 0; top: calc(100% + 10px); width: 290px; background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 8px; box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12); display: grid; gap: 2px; z-index: 30; }
-.sites-pop a { display: grid; gap: 2px; padding: 12px 14px; border-radius: 10px; }
-.sites-pop a:hover { background: var(--soft); }
-.sites-pop strong { color: var(--green); font-size: 15px; }
-.sites-pop span { color: var(--muted); font-size: 14px; }
+/* ---------- Header: dropdowns in the main nav ---------- */
+.nav { align-items: center; }
+.nav-drop { position: relative; }
+.nav-drop-btn { font: inherit; background: none; border: 0; padding: 0; cursor: pointer; color: var(--muted); display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; transition: color 0.2s; }
+.nav-drop-btn::after { content: ""; width: 5px; height: 5px; border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.2s; }
+.nav-drop-btn:hover, .nav-drop.open .nav-drop-btn { color: var(--green); }
+.nav-drop-btn.is-current { color: var(--green); font-weight: 600; }
+.nav-drop.open .nav-drop-btn::after { transform: translateY(1px) rotate(-135deg); }
+.nav-drop-menu { display: none; position: absolute; left: 50%; transform: translateX(-50%); top: calc(100% + 14px); min-width: 220px; background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 6px; box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12); z-index: 30; }
+.nav-drop-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -16px; height: 16px; }
+.nav-drop.open .nav-drop-menu { display: grid; gap: 2px; }
+.nav .nav-drop-menu a { padding: 10px 14px; border-radius: 9px; color: var(--ink, inherit); }
+.nav .nav-drop-menu a:hover { background: var(--soft); color: var(--green); }
+@media (hover: hover) and (min-width: 961px) {
+  .nav-drop:hover .nav-drop-menu, .nav-drop:focus-within .nav-drop-menu { display: grid; gap: 2px; }
+}
 @media (max-width: 960px) {
-  .sites-menu { display: none; }
-  .nav .nav-ext { display: block; color: var(--green); font-weight: 600; }
+  .nav { align-items: stretch; }
+  .nav-drop-menu { background: none; }
+  .nav-drop-btn { width: 100%; justify-content: space-between; padding: 10px 0; font-size: 18px; border-bottom: 1px solid var(--line); }
+  .nav-drop-menu { position: static; transform: none; box-shadow: none; border: 0; border-radius: 0; padding: 0 0 0 16px; min-width: 0; }
+  .nav-drop-menu::before { display: none; }
+  .nav .nav-drop-menu a { border-radius: 0; padding: 10px 0; }
 }

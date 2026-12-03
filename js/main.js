@@ -297,9 +297,13 @@ document.addEventListener('keydown', (e) => {
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
 
-// My websites menu: close when clicking elsewhere or pressing Escape
-const sitesMenu = document.querySelector('.sites-menu');
-if (sitesMenu) {
-  document.addEventListener('click', (e) => { if (!sitesMenu.contains(e.target)) sitesMenu.open = false; });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') sitesMenu.open = false; });
-}
+// Nav dropdowns (Credentials, My websites): click to open, click elsewhere or Escape to close
+const drops = document.querySelectorAll('.nav-drop');
+const setDrop = (d, open) => { d.classList.toggle('open', open); d.querySelector('.nav-drop-btn').setAttribute('aria-expanded', open); };
+drops.forEach((d) => d.querySelector('.nav-drop-btn').addEventListener('click', () => {
+  const open = !d.classList.contains('open');
+  drops.forEach((o) => setDrop(o, false));
+  setDrop(d, open);
+}));
+document.addEventListener('click', (e) => { drops.forEach((d) => { if (!d.contains(e.target)) setDrop(d, false); }); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') drops.forEach((d) => setDrop(d, false)); });

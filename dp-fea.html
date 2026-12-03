@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=20261203b">
 </head>
 <body id="top">
   <header class="site-header">
@@ -20,22 +20,26 @@
         <a href="myp.html">MYP Design</a>
         <a href="dp.html" aria-current="page">DP Design &amp; Technology</a>
         <a href="initiatives.html">Other initiatives</a>
-        <a href="certificates.html">Credentials</a>
-        <a class="nav-ext" href="https://mypdpdesignhub.com/" target="_blank" rel="noopener">MYP DP Design Hub ↗</a>
-        <a class="nav-ext" href="https://bricolagebysis.com/" target="_blank" rel="noopener">Bricolage by SIS ↗</a>
+        <div class="nav-drop">
+          <button class="nav-drop-btn" type="button" aria-expanded="false">Credentials</button>
+          <div class="nav-drop-menu">
+            <a href="certificates.html#certificates">Certificates</a>
+            <a href="certificates.html#recommendations">Recommendations</a>
+          </div>
+        </div>
+        <div class="nav-drop">
+          <button class="nav-drop-btn" type="button" aria-expanded="false">My websites</button>
+          <div class="nav-drop-menu">
+            <a href="https://mypdpdesignhub.com/" target="_blank" rel="noopener">MYP DP Design Hub <span aria-hidden="true">↗</span></a>
+            <a href="https://bricolagebysis.com/" target="_blank" rel="noopener">Bricolage by SIS <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
       </nav>
       <div class="header-actions">
         <button class="icon-btn" id="themeToggle" aria-label="Switch to dark mode" title="Toggle theme">
           <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
           <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
         </button>
-        <details class="sites-menu">
-          <summary>My websites</summary>
-          <div class="sites-pop">
-            <a href="https://mypdpdesignhub.com/" target="_blank" rel="noopener"><strong>MYP DP Design Hub ↗</strong><span>Criterion-wise teaching, IA guidance, lesson plans</span></a>
-            <a href="https://bricolagebysis.com/" target="_blank" rel="noopener"><strong>Bricolage by SIS ↗</strong><span>Our design students&rsquo; work at SIS</span></a>
-          </div>
-        </details>
         <a class="resume-btn" href="assets/Chaitra_R_CV.pdf" target="_blank" rel="noopener">Resume</a>
         <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
       </div>
@@ -117,6 +121,6 @@
     </figure>
     <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">›</button>
   </div>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=20261203b"></script>
 </body>
 </html>
