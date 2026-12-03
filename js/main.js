@@ -296,3 +296,10 @@ document.addEventListener('keydown', (e) => {
 // Footer year
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
+
+// My websites menu: close when clicking elsewhere or pressing Escape
+const sitesMenu = document.querySelector('.sites-menu');
+if (sitesMenu) {
+  document.addEventListener('click', (e) => { if (!sitesMenu.contains(e.target)) sitesMenu.open = false; });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') sitesMenu.open = false; });
+}

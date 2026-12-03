@@ -637,3 +637,21 @@ em.accent, .hero h1 em, .statement em, .big-statement em { font-weight: 500; }
   .tool-grid.sites { display: grid; grid-auto-flow: row; grid-template-columns: 1fr; overflow: visible; margin: 0; padding: 0; gap: 16px; }
   .tool-grid.sites .chips { display: flex; }
 }
+
+/* ---------- Header: My websites menu ---------- */
+.nav .nav-ext { display: none; }
+.sites-menu { position: relative; }
+.sites-menu summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; padding: 6px 16px; border: 1px solid var(--green); border-radius: 999px; color: var(--green); font-size: 15px; font-weight: 600; white-space: nowrap; transition: background 0.2s; }
+.sites-menu summary::-webkit-details-marker { display: none; }
+.sites-menu summary::after { content: ""; width: 6px; height: 6px; border-right: 1.8px solid currentColor; border-bottom: 1.8px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform 0.2s; }
+.sites-menu[open] summary::after { transform: translateY(1px) rotate(-135deg); }
+.sites-menu summary:hover, .sites-menu[open] summary { background: color-mix(in srgb, var(--green) 10%, transparent); }
+.sites-pop { position: absolute; right: 0; top: calc(100% + 10px); width: 290px; background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 8px; box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12); display: grid; gap: 2px; z-index: 30; }
+.sites-pop a { display: grid; gap: 2px; padding: 12px 14px; border-radius: 10px; }
+.sites-pop a:hover { background: var(--soft); }
+.sites-pop strong { color: var(--green); font-size: 15px; }
+.sites-pop span { color: var(--muted); font-size: 14px; }
+@media (max-width: 960px) {
+  .sites-menu { display: none; }
+  .nav .nav-ext { display: block; color: var(--green); font-weight: 600; }
+}
