@@ -663,9 +663,6 @@ em.accent, .hero h1 em, .statement em, .big-statement em { font-weight: 500; }
   .nav .nav-drop-menu a { border-radius: 0; padding: 10px 0; }
 }
 
-/* ---------- About: About me ---------- */
-.split-label .about-opener { font-family: var(--serif); font-style: italic; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.4; color: var(--green); max-width: 22ch; margin-top: 20px; }
-.about-text p { font-family: var(--serif); font-size: 20px; font-weight: 400; line-height: 1.65; letter-spacing: -0.005em; color: var(--ink); max-width: 60ch; font-variation-settings: "opsz" 18; }
-.about-text p + p { margin-top: 22px; }
-.about-text a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 640px) { .about-text p { font-size: 18px; } .split-label .about-opener { max-width: none; } }
+/* ---------- About: hero quote ---------- */
+.about-hero .hero-quote { margin-top: 26px; font-family: var(--serif); font-style: italic; font-size: clamp(20px, 2vw, 26px); line-height: 1.4; color: var(--band-ink); max-width: 36ch; padding-left: 18px; border-left: 3px solid var(--band-accent); }
+@media (max-width: 640px) { .about-hero .hero-quote { font-size: 19px; margin-top: 18px; padding-left: 14px; } }
