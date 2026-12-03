@@ -665,7 +665,7 @@ em.accent, .hero h1 em, .statement em, .big-statement em { font-weight: 500; }
 
 /* ---------- About: About me ---------- */
 .split-label .about-opener { font-family: var(--serif); font-style: italic; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.4; color: var(--green); max-width: 22ch; margin-top: 20px; }
-.about-text p { font-size: 18px; line-height: 1.7; color: var(--ink); max-width: 62ch; }
-.about-text p + p { margin-top: 18px; }
+.about-text p { font-family: var(--serif); font-size: 20px; font-weight: 400; line-height: 1.65; letter-spacing: -0.005em; color: var(--ink); max-width: 60ch; font-variation-settings: "opsz" 18; }
+.about-text p + p { margin-top: 22px; }
 .about-text a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
-@media (max-width: 640px) { .about-text p { font-size: 16.5px; } .split-label .about-opener { max-width: none; } }
+@media (max-width: 640px) { .about-text p { font-size: 18px; } .split-label .about-opener { max-width: none; } }
